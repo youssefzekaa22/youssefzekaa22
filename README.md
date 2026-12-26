@@ -9,7 +9,7 @@ Computer science graduate (2025), finishing NTI's 290-hour DevSecOps track in Ja
 **What I have actually run**
 
 - **A live Odoo 19 ERP on a hardened VPS** (freelance): Docker Compose, PostgreSQL behind a least-privilege role, backups on systemd timers, five-minute health checks with alerting, and Traefik as the only public entry point with HTTPS. Client work, no public repo.
-- **A Traefik microservices platform on Kubernetes**: PostgreSQL and Redis on StatefulSets with a PVC per pod, horizontal pod autoscaling, and a daily `pg_dump` CronJob writing to a PersistentVolume. Not public yet.
+- **A Traefik microservices platform on Kubernetes**: PostgreSQL and Redis on StatefulSets with a PVC per pod, horizontal pod autoscaling, and a daily `pg_dump` CronJob writing to a PersistentVolume.
 - **Three-tier applications containerized end to end**: multi-stage builds, non-root containers, databases off the host network, startup gated on `pg_isready` instead of a retry loop.
 
 **Selected work**
