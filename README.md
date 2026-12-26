@@ -16,6 +16,7 @@ Computer science graduate (2025), finishing NTI's 290-hour DevSecOps track in Ja
 
 | Repository | What is in it |
 |---|---|
+| [Traefik-Microservices-app](https://github.com/youssefzekaa22/Traefik-Microservices-app) | Three Flask services and an Nginx frontend behind Traefik, moved from Compose to Kubernetes: StatefulSets with a PVC each, HPAs from 2 to 10 pods, nightly `pg_dump` CronJob |
 | [Job-Application-Tracker](https://github.com/youssefzekaa22/Job-Application-Tracker) | Flask and PostgreSQL app in Compose: multi-stage build, non-root user, health-check-gated startup, data in a named volume |
 | [DevOps-guide](https://github.com/youssefzekaa22/DevOps-guide) | Zeeka Academy: 79 chapters of Arabic Linux, Git, networking and Kubernetes courses, self-hosted with Docker and deployed to Kubernetes through Deployment, Service and Ingress |
 | [recipe--app](https://github.com/youssefzekaa22/recipe--app) | React, Node and PostgreSQL stack containerized from scratch: Vite build to nginx, Prisma, layer caching, and the failures that taught me each of those |
