@@ -24,10 +24,10 @@ Computer science graduate (2025), finishing NTI's 290-hour DevSecOps track in Ja
 
 **Tools I work with**
 
-Containers and orchestration: Docker, Docker Compose, Kubernetes, Helm, Traefik
-Cloud and infrastructure: AWS, Terraform, Linux, Nginx
-Delivery and security: Jenkins, ArgoCD, Git, GitHub, Snyk, OWASP ZAP
-Data and scripting: PostgreSQL, Redis, Bash, Python
+- **Containers and orchestration:** Docker, Docker Compose, Kubernetes, Helm, Traefik
+- **Cloud and infrastructure:** AWS, Terraform, Linux, Nginx
+- **Delivery and security:** Jenkins, ArgoCD, Git, GitHub, Snyk, OWASP ZAP
+- **Data and scripting:** PostgreSQL, Redis, Bash, Python
 
 **Elsewhere**
 
